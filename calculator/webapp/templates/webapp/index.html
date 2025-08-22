@@ -1,0 +1,26 @@
+{% load static %}
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Калькулятор API</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <h1>Калькулятор API</h1>
+
+    <input type="number" id="numA" placeholder="Число A">
+    <input type="number" id="numB" placeholder="Число B">
+    <br>
+
+    <button data-url="/api/add/">+</button>
+    <button data-url="/api/subtract/">-</button>
+    <button data-url="/api/multiply/">*</button>
+    <button data-url="/api/divide/">/</button>
+
+    <div id="result"></div>
+
+    <script src="{% static 'calculator.js' %}"></script>
+</body>
+</html>
+
+
